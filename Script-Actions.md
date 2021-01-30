@@ -35,6 +35,8 @@ Here is a list of all the player actions currently in the game.
 
 * **player.settime[time]** - _Changes the player's time. The "time" argument has to be a number between 0 and 24000. To reset the time back to default, use an argument that isn't a number, for example: "reset" or "text"._
 
+* **player.setfireticks[ticks]** - _Sets how long a player is on fire for. Please note that this is in ticks and not in seconds (1 second = 20 ticks)._
+
 # Script Actions
 Here is a list of all the script actions currently in the game.
 
