@@ -6,4 +6,4 @@ UltraScript is a scripting language made in DiamondFire.
 
 # Where can I find UltraScript?
 To use UltraScript, join DiamondFire _(IP: mcdiamondfire.com)_ and type
-**/join 10622** in chat.
+`**/join 10622**` in chat.
