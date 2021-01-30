@@ -2,5 +2,8 @@ Welcome to the UltraScript wiki! This wiki will explain how to use UltraScript.
 
 
 # What is UltraScript?
+UltraScript is a scripting language made in DiamondFire.
 
-# **What is UltraScript?**
+# Where can I find UltraScript?
+To use UltraScript, join DiamondFire _(IP: mcdiamondfire.com)_ and type
+**/join 10622** in chat.
