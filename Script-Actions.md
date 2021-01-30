@@ -31,7 +31,7 @@ Here is a list of all the player actions currently in the game.
 
 * **player.cleareffects[]** - _Removes all effects from the player._
 
-* **player.launchprojectile[type;name;speed;inaccuracy]** - _Launches a projectile from the player's location. Please note that the projectile type is the id of the item you would normally put in your code chest. For example "fire_charge", "wither_skeleton_skull", "trident" or "arrow"._
+* **player.launchprojectile[type;name;speed;inaccuracy]** - _Launches a projectile from the player's location. Please note that the projectile type is the id of the item you would normally put in your code chest. For example "fire_charge", "wither_skeleton_skull", "trident" or "arrow". If you don't want a projectile name, use &r._
 
 * **player.settime[time]** - _Changes the player's time. The "time" argument has to be a number between 0 and 24000. To reset the time back to default, use an argument that isn't a number, for example: "reset" or "text"._
 
