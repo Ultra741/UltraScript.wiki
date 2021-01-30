@@ -7,3 +7,4 @@ First things first, some actions require multiple arguments. You have to split a
 # Script Actions
 Here is a list of all the actions currently in the game.
 
+* **player.sendmessage[message]** - _Sends the player a message. You can use color codes such as &6 or &l._
