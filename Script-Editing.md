@@ -19,15 +19,17 @@ the plot. You can also find a list of commands below.
 
 - **@script insert <index>*** - _Inserts a new line into your script between two other lines._ Example:
 
-**Old Script:** `1: player.sendmessage[&eThis is the first message]`
-`2: player.sendmessage[&6This is the second message]`
+**Old Script:** 
+* `player.sendmessage[&eThis is the first message]`
+* `player.sendmessage[&6This is the second message]`
 
 - **@script insert 2**
 - **@wait[100]**
 
-**New Script:** * `1: player.sendmessage[&eThis is the first message]`
-* `2: wait[100]`
-* `3: player.sendmessage[&6This is the second message]`
+**New Script:** 
+* `player.sendmessage[&eThis is the first message]`
+* `wait[100]`
+* `player.sendmessage[&6This is the second message]`
 
 
 
