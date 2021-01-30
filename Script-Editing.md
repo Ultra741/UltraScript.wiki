@@ -18,7 +18,7 @@ the plot. You can also find a list of commands below.
 
 - **@script run** - _Runs all the lines of your current script._
 
-**Note:** Commands that are marked with a * require an input.
+**Note:** Commands that are marked with a * require an input. For example, instead of using `@script add player.sendmessage[&6Hello!]` you want to use `@script add` and after you did that command, use `@player.sendmessage[&6Hello!]`.
 
 
 
