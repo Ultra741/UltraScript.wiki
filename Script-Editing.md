@@ -6,4 +6,20 @@ the plot. You can also find a list of commands below.
 
 **@script add*** - _Adds a new line to your script_
 
+**@script remove <index>*** - _Removes a line from your script at a specified index_
+
+**@script set <index>*** - _Changes a line of your script at a specified index_
+Example:
+
+**Old Script:**
+`1: player.sendmessage[&6Hello there!]`
+
+- **@script set 1**
+- **@player.sendhover[&6Hello there!,&aCongrats! You found the secret hover!]**
+
+**New Script:**
+`1: player.sendhover[&6Hello there!,&aCongrats! You found the secret hover!]`
+
+
+
 
