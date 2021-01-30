@@ -17,7 +17,7 @@ the plot. You can also find a list of commands below.
 
 **New Script:** `1: player.sendhover[&6Hello there!,&aCongrats! You found the secret hover!]`
 
-- **@script insert <index>*** - _Inserts a new line into your script between two other lines._ Example:
+- **@script insert <index>*** - _Inserts a new line into your script in between two other lines._ Example:
 
 **Old Script:** 
 * `player.sendmessage[&eThis is the first message]`
