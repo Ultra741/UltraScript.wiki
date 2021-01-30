@@ -25,9 +25,9 @@ the plot. You can also find a list of commands below.
 - **@script insert 2**
 - **@wait[100]**
 
-**New Script:** `1: player.sendmessage[&eThis is the first message]`
-`2: wait[100]`
-`3: player.sendmessage[&6This is the second message]`
+**New Script:** * `1: player.sendmessage[&eThis is the first message]`
+* `2: wait[100]`
+* `3: player.sendmessage[&6This is the second message]`
 
 
 
