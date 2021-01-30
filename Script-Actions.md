@@ -5,7 +5,7 @@ First things first, some actions require multiple arguments. You have to split a
 `player.sendhover[&6Hello there!;&aEpic hover text]`.
 
 # Player Actions
-Here is a list of all player actions currently in the game.
+Here is a list of all the player actions currently in the game.
 
 * **player.sendmessage[message]** - _Sends the player a message in chat. You can use color codes such as &6 or &l._
 
@@ -35,5 +35,9 @@ Here is a list of all player actions currently in the game.
 
 * **player.settime[time]** - _Changes the player's time. The "time" argument has to be a number between 0 and 24000. To reset the time back to default, use an argument that isn't a number, for example: "reset" or "text"._
 
+# Script Actions
+Here is a list of all the script actions currently in the game.
+
+* **wait[duration]** - _Pauses your script for a specified amount of delay._
 
 
