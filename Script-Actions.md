@@ -13,7 +13,7 @@ Here is a list of all player actions currently in the game.
 
 * **player.sendtitle[title;subtitle;duration;fade in length;fade out length]** - _Shows a title to the player. You can use color codes such as &6 or &l. For an empty (sub)title use &r._
 
-* **player.sendhover[message;hover message]** - _Sends the player a message in chat_
+* **player.sendhover[message;hover message]** - _Sends the player a message in chat, that displays another message when the player hovers over it. You can use color codes such as &6 or &l._
 
 * **player.launchforward[power]** - _Launches the player forwards._
 
@@ -32,6 +32,8 @@ Here is a list of all player actions currently in the game.
 * **player.cleareffects[]** - _Removes all effects from the player._
 
 * **player.launchprojectile[type;name;speed;inaccuracy]** - _Launches a projectile from the player's location._
+
+* **player.settime[time]** - _Changes the player's time. The "time" argument has to be a number between 0 and 24000. To reset the time back to default, use an argument that isn't a number, for example: "reset" or "text"._
 
 
 
