@@ -10,12 +10,15 @@ the plot. You can also find a list of commands below.
 
 - **@script set <index>*** - _Changes a line of your script at a specified index._ Example:
 
-**Old Script:** `1: player.sendmessage[&6Hello there!]`
+**Old Script:** 
+* `player.sendmessage[&6Hello there!]`
 
-- **@script set 1**
-- **@player.sendhover[&6Hello there!,&aCongrats! You found the secret hover!]**
+**Commands:**
+* **@script set 1**
+* **@player.sendhover[&6Hello there!,&aCongrats! You found the secret hover!]**
 
-**New Script:** `1: player.sendhover[&6Hello there!,&aCongrats! You found the secret hover!]`
+**New Script:** 
+* `player.sendhover[&6Hello there!,&aCongrats! You found the secret hover!]`
 
 - **@script insert <index>*** - _Inserts a new line into your script in between two other lines._ Example:
 
@@ -23,8 +26,9 @@ the plot. You can also find a list of commands below.
 * `player.sendmessage[&eThis is the first message]`
 * `player.sendmessage[&6This is the second message]`
 
-- **@script insert 2**
-- **@wait[100]**
+**Commands:**
+* **@script insert 2**
+* **@wait[100]**
 
 **New Script:** 
 * `player.sendmessage[&eThis is the first message]`
