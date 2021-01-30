@@ -25,7 +25,7 @@ Here is a list of all the player actions currently in the game.
 
 * **player.removeworldborder[]** - _Removes the player's worldborder. No arguments are required._
 
-* **player.giveeffect[effect;amplifier;duration]** - _Gives a player an effect for example "speed" or "jump boost"._
+* **player.giveeffect[effect;amplifier;duration]** - _Gives a player an effect for example "speed" or "jump boost". Please note that the duration is in ticks and not in seconds (1 second = 20 ticks)._
 
 * **player.removeeffect[effect]** - _Removes one effect from the player._
 
