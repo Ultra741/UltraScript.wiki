@@ -4,9 +4,34 @@ In this page you can see a list of all actions currently in the game.
 First things first, some actions require multiple arguments. You have to split arguments using a **;**. For example:
 `player.sendhover[&6Hello there!;&aEpic hover text]`.
 
-# Script Actions
-Here is a list of all the actions currently in the game.
+# Player Actions
+Here is a list of all player actions currently in the game.
 
 * **player.sendmessage[message]** - _Sends the player a message in chat. You can use color codes such as &6 or &l._
 
 * **player.actionbar[message]** - _Sends the player an actionbar message. You can use color codes such as &6 or &l._
+
+* **player.sendtitle[title;subtitle;duration;fade in length;fade out length]** - _Shows a title to the player. You can use color codes such as &6 or &l. For an empty (sub)title use &r._
+
+* **player.sendhover[message;hover message]** - _Sends the player a message in chat_
+
+* **player.launchforward[power]** - _Launches the player forwards._
+
+* **player.launchup[power]** - _Launches the player upwards._
+
+* **player.setworldborder[x;z;radius]** - _Sets the player's worldborder._
+
+* **player.shiftworldborder[new radius;blocks per second]** - _Shifts the player's worldborder at a certain speed._
+
+* **player.removeworldborder[]** - _Removes the player's worldborder. No arguments are required._
+
+* **player.giveeffect[effect;amplifier;duration]** - _Gives a player an effect for example "speed" or "jump boost"._
+
+* **player.removeeffect[effect]** - _Removes one effect from the player._
+
+* **player.cleareffects[]** - _Removes all effects from the player._
+
+* **player.launchprojectile[type;name;speed;inaccuracy]** - _Launches a projectile from the player's location._
+
+
+
