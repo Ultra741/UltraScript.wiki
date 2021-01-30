@@ -31,13 +31,13 @@ Here is a list of all the player actions currently in the game.
 
 * **player.cleareffects[]** - _Removes all effects from the player._
 
-* **player.launchprojectile[type;name;speed;inaccuracy]** - _Launches a projectile from the player's location._
+* **player.launchprojectile[type;name;speed;inaccuracy]** - _Launches a projectile from the player's location. Please note that the projectile type is the id of the item you would normally put in your code chest. For example "fire_charge", "wither_skeleton_skull", "trident" or "arrow"._
 
 * **player.settime[time]** - _Changes the player's time. The "time" argument has to be a number between 0 and 24000. To reset the time back to default, use an argument that isn't a number, for example: "reset" or "text"._
 
 # Script Actions
 Here is a list of all the script actions currently in the game.
 
-* **wait[duration]** - _Pauses your script for a specified amount of delay._
+* **wait[duration]** - _Pauses your script for a specified amount of delay. Please note that the duration is in ticks and not in seconds (1 second = 20 ticks)._
 
 
