@@ -6,11 +6,11 @@ the plot. You can also find a list of commands below.
 
 - **@script add*** - _Adds a new line to your script._
 
-- **@script remove (index)*** - _Removes a line from your script at a specified index._
+- **@script remove (index)** - _Removes a line from your script at a specified index._
 
-- **@script set (index)*** - _Changes a line of your script at a specified index._ Example:
+- **@script set (index)*** - _Changes a line of your script at a specified index._
 
-- **@script insert (index)*** - _Inserts a new line into your script in between two other lines._ Example:
+- **@script insert (index)*** - _Inserts a new line into your script in between two other lines._
 
 - **@script list** - _Shows you a list of all the current lines in your script._
 
