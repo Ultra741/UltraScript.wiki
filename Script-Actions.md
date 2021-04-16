@@ -8,7 +8,7 @@ First things first, some actions require multiple arguments. You have to split a
 Here is a list of all the player actions currently in the game.
 
 * **player.sendmessage[message]** - _Sends the player a message in chat._
- * Supports color codes such as &6 and &l. 
+       * Supports color codes such as &6 and &l. 
 
 * **player.actionbar[message]** - _Sends the player an actionbar message. You can use color codes such as &6 or &l._
 
